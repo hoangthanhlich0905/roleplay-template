@@ -39,7 +39,7 @@ Bạn **không cần tự ngồi lọc hay tự copy vào từng file**. Sau khi
 | `[export truyện]` / `[export story]` | Xuất riêng **biên niên sử câu chuyện** (gộp `timeline.md`, `relationships.md`, `story_log.md`) thành 1 file `.md` sạch trong `exports/` để đọc lại hoặc chia sẻ. | `[export truyện]` |
 | `Tiếp tục` *(ở đoạn chat mới)* | **"Chuyển sinh" sang chat mới:** AI tự đọc `database/` (gồm cả `auxiliary_rules.md`) + `memory/` + `style_anchors.md` và nối tiếp đúng giọng văn & cảnh đang dang dở. | `Tiếp tục` |
 | `((OOC: ...))` hoặc `((...))` | Chỉ đạo ngoài vai với AI (chỉnh nhịp, tua cảnh, đổi hướng cốt truyện) mà không làm đứt mạch nhập vai. | `((OOC: cho NPC B xuất hiện bất ngờ lúc trời đổ mưa))` |
-| `((OOC: ngắn))` / `((OOC: dài))` | Đổi độ dài mỗi lượt trả lời ngay lập tức (mặc định: 250–450 chữ). | `((OOC: cảnh đánh nhau này viết ngắn gọn, dồn dập nhé))` |
+| `((OOC: ngắn))` / `((OOC: dài))` | Đổi độ dài mỗi lượt trả lời ngay lập tức (mặc định linh hoạt theo nhịp cảnh: 120–380 chữ, không bôi chữ tả thừa). | `((OOC: cảnh đánh nhau này viết ngắn gọn, dồn dập nhé))` |
 | `@ten_file` | Nhắc đích danh 1 file cụ thể nếu muốn AI chắc chắn mở đọc ở lượt đó. | `@database/npcs/rengoku.md` |
 
 ### C. Lệnh Hệ Thống Antigravity (Slash Commands)

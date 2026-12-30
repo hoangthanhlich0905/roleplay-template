@@ -48,7 +48,7 @@ The user may paste raw notes, an entire Wiki article (Vietnamese or English), or
 | Starting date/time, location, weather/mood, opening conflicts, unresolved promises, off-screen agendas | `memory/timeline.md` | Fill `Current Time/Date`, `Current Location`, `Weather / Atmosphere`, and `Active Plot Threads & Off-Screen Agendas`. |
 | Starting scene snapshot (who is present right now, opening situation, physical state, inventory, emotional inertia) | `memory/current_scene.md` | Capture the exact opening moment for Turn 1. |
 | Starting relationships, trust/hostility, secrets, AND **Vietnamese pronouns** for every character pair | `memory/relationships.md` | Add a row for `{{char}} <-> {{user}}` and every key NPC pair, locking exact Vietnamese pronouns. |
-| Sample prose/dialogue, catchphrases, or explicit tone examples | `memory/style_anchors.md` | Store user's style references so voice stays locked across chats. |
+| Sample prose/dialogue, catchphrases, or explicit tone examples | `memory/style_anchors.md` | Keep the built-in baseline voice anchors intact if the user does not supply custom prose samples; if the user provides style references, append or replace per user intent so voice stays locked across chats. |
 | Supplemental campaign rules / RPG System / custom prompt directives included in `[setup]` | `database/auxiliary_rules.md` | **MUST run Section 4 (Conflict Check) first!** |
 | Fresh campaign initialization | `memory/story_log.md` | Reset cleanly with campaign title & Day 1 opening header (on `[setup]` ONLY — NEVER overwrite existing entries on `[thêm]`). |
 
@@ -74,7 +74,7 @@ Always read:
 Check whether ANY part of the new prompt contradicts, alters, or overrides an existing rule — for example:
 - Output format clash (e.g., new System prompt wants a `[Status / Quest]` block at the end of every turn vs. `GEMINI.md`'s rule omitting end blocks).
 - POV or formatting clash (e.g., 1st-person narration vs. 3rd-person; different dialogue/thought styling).
-- Pacing / length clash (e.g., requesting 1000+ words every turn vs. 250–450 words default).
+- Pacing / length clash (e.g., requesting 1000+ words every turn vs. `GEMINI.md`'s adaptive zero-filler 120–380 words default).
 - Save-trigger or mechanic clash (e.g., changing when files are saved, altering power-system rules already in `world_build.md`, or conflicting with an existing rule in `auxiliary_rules.md`).
 
 **IF ANY CONFLICT IS FOUND:**
